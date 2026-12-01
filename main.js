@@ -254,7 +254,9 @@ const visualWorks = [
   { src: 'assets/img/extracted/visual-07-towers.jpg', title: '双城地标', label: 'TWO TOWERS', category: 'CITY POSTER', year: '2024', w: 1555, h: 2200, description: '哈尔滨龙塔与东方明珠并置，讨论两座城市的地标记忆。', alt: '哈尔滨龙塔与上海东方明珠城市海报' },
   { src: 'assets/img/extracted/visual-08-singer.jpg', title: '艺苑好声音', label: 'CAMPUS SINGER', category: 'EVENT POSTER', year: '2024', w: 762, h: 2000, description: '校园十佳歌手大赛主视觉，以明快色彩和人物插画构成。', alt: '艺苑好声音校园歌手大赛海报' },
   { src: 'assets/img/extracted/visual-09-race.jpg', title: '燃动青春', label: 'TEAM CHALLENGE', category: 'EVENT POSTER', year: '2025', w: 900, h: 383, description: '多人多足挑战赛海报，用运动场景与暖色块组织信息。', alt: '燃动青春多人多足挑战赛海报' },
-  { src: 'assets/img/extracted/visual-10-calla-lily.jpg', title: '马蹄莲 · CALLA LILY', label: 'CALLA LILY', category: 'FLOWER POSTER', year: '2026', w: 1424, h: 2000, description: '马蹄莲花卉海报，喷绘笔触与柔粉色块烘托白色花姿的纯净。', alt: '马蹄莲花卉海报，白色花朵与绿粉喷绘色块' }
+  { src: 'assets/img/extracted/visual-10-calla-lily.jpg', title: '马蹄莲 · CALLA LILY', label: 'CALLA LILY', category: 'FLOWER POSTER', year: '2026', w: 1424, h: 2000, description: '马蹄莲花卉海报，喷绘笔触与柔粉色块烘托白色花姿的纯净。', alt: '马蹄莲花卉海报，白色花朵与绿粉喷绘色块' },
+  { src: 'assets/img/extracted/visual-11-beijing.jpg', title: '古今 · 北京', label: 'BEIJING', category: 'CITY POSTER', year: '2024', w: 763, h: 1080, description: '以红色字母与黑色墨迹组织央视总部大楼和故宫图像，呈现城市的新旧并置。', alt: '北京城市海报，央视总部大楼与故宫图像并置' },
+  { src: 'assets/img/extracted/visual-12-chongqing-alt.jpg', title: '山城 · 重庆 II', label: 'CHONGQING 02', category: 'CITY POSTER', year: '2024', w: 763, h: 1080, description: '暖黄色调中层叠传统屋顶与现代高楼，呈现重庆历史与未来的城市层次。', alt: '重庆城市海报，传统屋顶与现代高楼在暖黄天空下叠合' }
 ];
 
 const visualGrid = document.querySelector('#visual-grid');
